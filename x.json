@@ -1,0 +1,95 @@
+[
+	{
+		"idServico": "D6BB72BC-80D9-4AC4-924C-7C8503F37367",
+		"solicitantes": [
+			{
+				"idTipoSolicitante": 1032,
+				"tipoSolicitante": "O próprio motorista, o procurador do motorista."
+			}
+		],
+		"etapas": [
+			{
+				"idCensoServicoEtapa": "4AFF421A-2357-42E6-B00E-405DBC30FBF3",
+				"etapaTitulo": "Pela internet",
+				"etapaDescricao": "Faça login no site do Detran-SP Clique aqui e solicite a 2ª via da CNH.  Pague a taxa de emissão conforme orientações do Detran-SP.  Receba o documento físico no endereço cadastrado em até 14 dias.   https://www.detran.sp.gov.br/wps/portal/portaldetran/cidadao/habilitacao/fichaservico/solicitacao2viaCNH",
+				"documentacao": "Documentação não necessária",
+				"tempoEsperaAtendimento": 0,
+				"medidaTempoAtendimento": "Não estimado",
+				"prazoMaxConclusao": "2",
+				"medida": "Imediato",
+				"taxas": [
+					{
+						"idCensoServicoEtapa": "4AFF421A-2357-42E6-B00E-405DBC30FBF3",
+						"idTaxaEtapa": "305BDB9E-26EC-4278-8D3D-9F2AA80BC7D3",
+						"codTaxa": 1,
+						"somaTaxaTotal": false,
+						"taxaTitulo": "Taxa de emissão e envio da CNH",
+						"valorTaxa": "R$ 133.17",
+						"formasPagamento": "pagamento em bancos conveniados, casas lotéricas ou via Pix ",
+						"dtCadastro": "2025-03-12T10:47:30.173000Z"
+					}
+				]
+			},
+			{
+				"idCensoServicoEtapa": "BB78D5F6-22EF-4D24-BFCE-CC85942EA922",
+				"etapaTitulo": "Presencialmente",
+				"etapaDescricao": "Agende o atendimento e vá até a unidade do Detran-SP com os documentos necessários. Pague a taxa de emissão, conforme as orientações do Detran-SP. Apresente o documento que comprove a alteração dos dados. Receba o documento físico no endereço cadastrado em até 14 dias. ",
+				"documentacao": "Documentação não necessária",
+				"tempoEsperaAtendimento": 0,
+				"medidaTempoAtendimento": "Não estimado",
+				"prazoMaxConclusao": "1",
+				"duracao": 3,
+				"medida": "dias úteis"
+			}
+		],
+		"documentos": [
+			{
+				"idTipoDocumentosNecessarios": 6069,
+				"tipoDocumentosNecessarios": "{\"delta\":{\"ops\":[{\"insert\":\"Pela internet: CPF (pessoa física) para login no portal.\"}]},\"html\":\"<p>Pela internet: CPF (pessoa física) para login no portal.</p>\"}",
+				"validadeInfAdcionais": "."
+			},
+			{
+				"idTipoDocumentosNecessarios": 6495,
+				"tipoDocumentosNecessarios": "{\"delta\":{\"ops\":[{\"insert\":\"Presencialmente: RG ou documento de identidade equivalente. Comprovante da alteração de dados (exemplo: comprovante de residência).\"}]},\"html\":\"<p>Presencialmente: RG ou documento de identidade equivalente. Comprovante da alteração de dados (exemplo: comprovante de residência).</p>\"}",
+				"validadeInfAdcionais": "Presencialmente"
+			}
+		],
+		"legislacoes": [
+			{
+				"idLegislacao": "F1AE0DCD-0249-4CE9-90EB-4C158C763897",
+				"titulo": "Resoluções Contran nº 789/20 e 1001/23",
+				"legislacaoURL": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+			},
+			{
+				"idLegislacao": "CB76D335-7A19-4682-9840-C7BFAEA26F57",
+				"titulo": "Código de Trânsito Brasileiro (CTB), art. 148, parágrafo 3º.",
+				"legislacaoURL": "https://www.planalto.gov.br/ccivil_03/leis/L9503Compilado.htm"
+			}
+		],
+		"informacoes": [
+			{
+				"idServicoOutrasInformacoes": "34042744-CE6F-4066-BF66-74837022937A",
+				"outrasInformacoes": "Para outras informações, https://www.detran.sp.gov.br/wps/portal/portaldetran/cidadao/habilitacao/fichaservico/solicitacao2viaCNH\" rel=\"noopener noreferrer\" target=\"_blank\">consulte aqui."
+			}
+		],
+		"enderecos": "TO BE ADDED BACK",
+		"servico": "Emitir 2ª via da CNH",
+		"descricao": "Solicitação de um novo documento de habilitação (CNH ou Permissão para dirigir) emitido durante a validade do documento anterior, devido à perda, furto, roubo ou mau estado de conservação. ",
+		"apelido": "Habilitação",
+		"codOrgao": "98414",
+		"orgao": "Departamento Estadual de Trânsito de São Paulo - Detran-SP",
+		"canalWeb": "https://www.detran.sp.gov.br/detransp/pb/servico/habilitacao/_emitir_2via_cnh?id=carta_de_servico_emitir_2via_cnh&idServicoCarta=D6BB72BC-80D9-4AC4-924C-7C8503F37367",
+		"canalApp": "https://play.google.com/store/apps/details?id=br.gov.sp.prodesp.pptdigital&hl=pt_BR&gl=US&pli=1",
+		"canalFacebook": "https://www.facebook.com/detranspoficial/",
+		"canalInstagram": "https://www.instagram.com/detranspoficial/",
+		"canalTotem": "detran/cnh/segunda-via/processar-cpf",
+		"agendamento": "https://operacoes.sp.gov.br/OperacoesWeb/redirectAgendarServico?tipoServico=20&idServicoCarta=D6BB72BC-80D9-4AC4-924C-7C8503F37367",
+		"dtAlteracao": "2025-09-03T11:36:52.320000-03:00",
+		"somaTempoEtapa": "O tempo de duração desse serviço varia de acordo com as etapas. Consulte como fazer para saber quanto tempo leva.",
+		"somataxasEtapas": ["O valor total é de R$ 133.17"],
+		"nivelGoverno": "Estadual",
+		"tipoPublico": "Cidadão",
+		"idCensoTipoServico": 3,
+		"isConclusivo": false
+	}
+]

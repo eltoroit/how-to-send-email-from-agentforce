@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>ASS010</name>
+        <label>ASS010</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>outEmailResponse</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>inEmailRequest</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>Generates and sends an email</description>
+    <environments>Default</environments>
+    <interviewLabel>ET: Generate Email {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>ET: Generate Email</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>ASS010</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <description>Email Request</description>
+        <name>inEmailRequest</name>
+        <apexClass>ETEmail</apexClass>
+        <dataType>Apex</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Email Response</description>
+        <name>outEmailResponse</name>
+        <apexClass>ETEmail</apexClass>
+        <dataType>Apex</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

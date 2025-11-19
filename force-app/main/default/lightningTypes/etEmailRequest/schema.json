@@ -1,0 +1,5 @@
+{
+	"title": "Request Email",
+	"description": "Email Request",
+	"lightning:type": "@apexClassType/c__ETEmail"
+}

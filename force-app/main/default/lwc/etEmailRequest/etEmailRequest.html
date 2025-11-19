@@ -1,0 +1,13 @@
+<template>
+	<lightning-card title="Email Request">
+		<div class="slds-var-p-around_medium">
+			<lightning-input label="Subject" value={email.subject} disabled={readOnly}></lightning-input>
+			<lightning-input label="Body" value={email.body} disabled={readOnly}></lightning-input>
+			<lightning-input label="From Address" value={email.fromAddress} disabled={readOnly}></lightning-input>
+			<lightning-input label="To Address" value={email.toAddress} disabled={readOnly}></lightning-input>
+			<lightning-input label="CC Address" value={email.ccAddress} disabled={readOnly}></lightning-input>
+			<lightning-input label="BCC Address" value={email.bccAddress} disabled={readOnly}></lightning-input>
+			<lightning-input label="Template ID" value={email.templateId} disabled={readOnly}></lightning-input>
+		</div>
+	</lightning-card>
+</template>
